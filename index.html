@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathieu Schiltz Stoos — Lux / Nox</title>
+<meta name="description" content="An index of artefacts by Mathieu Schiltz Stoos: systems for people, questions for systems.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,700,400i&f[]=switzer@400,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%23ece7db'/%3E%3Crect x='16' width='16' height='32' fill='%230c0c0a'/%3E%3Crect x='15' y='6' width='2' height='20' fill='%23f2b705'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#ledger">Skip to the ledger</a>
+
+<!-- ───────── HERO: the terminator ───────── -->
+<header class="hero" id="hero" aria-label="Introduction">
+  <div class="layer lux" aria-hidden="false">
+    <div class="grid-bg"></div>
+    <div class="hero-inner">
+      <p class="eyebrow mono">LUX · day side · structure</p>
+      <h1 class="name">Mathieu<br>Schiltz&nbsp;Stoos</h1>
+      <p class="claim">builds systems<br>for people.</p>
+      <p class="meta mono">HR / HRIS · organisational design · change · Luxembourg</p>
+    </div>
+  </div>
+  <div class="layer nox" id="nox" aria-hidden="true">
+    <canvas id="automaton"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow mono">NOX · night side · intuition</p>
+      <p class="name" role="presentation">Mathieu<br>Schiltz&nbsp;Stoos</p>
+      <p class="claim">asks questions<br>of systems.</p>
+      <p class="meta mono">philosophy of science &amp; technology · simulations · Eurasia</p>
+    </div>
+  </div>
+  <div class="terminator" id="terminator" role="slider" tabindex="0"
+       aria-label="Move the line between day and night" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+    <span class="grip mono">◀ drag ▶</span>
+  </div>
+  <p class="hint mono">Drag the line. Both halves are true.</p>
+</header>
+
+<main>
+
+<!-- ───────── COORDINATES ───────── -->
+<section class="coords" aria-labelledby="coords-h">
+  <div class="wrap">
+    <h2 id="coords-h" class="sec mono"><span>§1</span> Coordinates</h2>
+    <div class="coords-grid">
+      <p class="bio">
+        Works where people meet systems: training architectures, HR data, change units, governance grids.
+        Spends the evenings building simulations that ask what a system is, and where a pattern becomes an individual.
+        Trained in philosophy of science and technology and in business psychology, which turns out to be the same job seen from two sides.
+      </p>
+      <dl class="facts mono">
+        <div><dt>Base</dt><dd>Luxembourg</dd></div>
+        <div><dt>Day job</dt><dd>Expert RH · SIRH, Luxembourg public administration</dd></div>
+        <div><dt>Before</dt><dd>HR development, CGDIS</dd></div>
+        <div><dt>Languages</dt><dd>Lëtzebuergesch · Français · Deutsch · English · 中文 · немного русского</dd></div>
+        <div><dt>Waypoints</dt><dd>Taiwan 2020 · Everest Base Camp · World Nomad Games, Kyrgyzstan 2026</dd></div>
+        <div><dt>Toolchain</dt><dd>Odoo · SAP · SharePoint · Qlik · Jira · SQL · R · Python · AI agents</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── MAP + LEDGER ───────── -->
+<section class="atlas" id="ledger" aria-labelledby="atlas-h">
+  <div class="wrap">
+    <h2 id="atlas-h" class="sec mono"><span>§2</span> Ledger of artefacts</h2>
+    <p class="lede">Twenty-five things, placed on two axes. Left to right: from structure to intuition. Bottom to top: from the institution to the cosmos. Hover a point or a row; open what is live.</p>
+
+    <div class="filters mono" role="group" aria-label="Filter by kind" id="filters"></div>
+
+    <div class="atlas-grid">
+      <figure class="map" aria-label="Map of artefacts on two axes">
+        <svg id="map" viewBox="0 0 600 600" role="img" aria-labelledby="map-title">
+          <title id="map-title">Artefacts plotted from structure to intuition and from institution to cosmos</title>
+        </svg>
+        <figcaption class="mono" id="map-cap">— hover a point —</figcaption>
+      </figure>
+
+      <ol class="rows" id="rows"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── DOCTRINE ───────── -->
+<section class="doctrine" aria-labelledby="doc-h">
+  <div class="wrap">
+    <h2 id="doc-h" class="sec mono"><span>§3</span> Working doctrine</h2>
+    <ol class="theses">
+      <li><span class="n mono">I</span><p>What an institution <em>declares</em>, <em>measures</em> and <em>rewards</em> should point the same way. Most of the work is finding where they don't.</p></li>
+      <li><span class="n mono">II</span><p>Coherence without flattening: an organisation should become more whole and its people less interchangeable at the same time. Call it <em>collective individuation</em>.</p></li>
+      <li><span class="n mono">III</span><p>A model can produce falsehoods but cannot err. The signature stays human.</p></li>
+      <li><span class="n mono">IV</span><p>Sovereignty is the practical ability to refuse, which takes several partners, documented interfaces and a real exit.</p></li>
+      <li><span class="n mono">V</span><p>Label the speculation. Leave the objections on the page.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────── TRANSMISSION END ───────── -->
+<footer class="end" aria-labelledby="end-h">
+  <div class="wrap">
+    <h2 id="end-h" class="sec mono"><span>§4</span> End of transmission</h2>
+    <div class="end-grid">
+      <p class="sign">Open a channel.</p>
+      <ul class="links mono">
+        <li><a href="https://github.com/GODusesVPN">github / GODusesVPN ↗</a></li>
+        <li><a href="https://luxnox.lu">luxnox.lu ↗</a></li>
+      </ul>
+    </div>
+    <p class="colophon mono">
+      Colophon: assembled with an AI from notes the author left lying around, then signed by a human.
+      Who made it is left as an open question, which is half the point.
+      Set in Zodiak, Switzer and JetBrains Mono. The night side runs Wolfram's Rule 30.
+    </p>
+  </div>
+</footer>
+
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
