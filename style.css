@@ -88,6 +88,7 @@ section,footer{padding:clamp(4rem,9vw,8rem) 0}
 .row .m{display:block;font-family:var(--mono);font-size:.7rem;color:var(--moon-2);margin-top:.25rem;letter-spacing:.04em}
 .badge{font-family:var(--mono);font-size:.64rem;text-transform:uppercase;letter-spacing:.14em;padding:.2rem .45rem;border:1px solid #3a3830;color:var(--moon-2);white-space:nowrap}
 .badge.live{border-color:var(--sun);color:var(--sun)}
+.badge.code{border-color:#8a8470;color:var(--moon)}
 .badge.live::before{content:"● ";color:var(--vermilion)}
 .row.on .t,.row:hover .t{color:var(--sun)}
 .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}

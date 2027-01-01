@@ -6,7 +6,7 @@ A portfolio built as a split screen. Day side: systems for people. Night side: q
 Drag the line between them; both halves are true.
 
 - **§1 Coordinates.** Who, where, which languages.
-- **§2 Ledger of artefacts.** Twenty-five works placed on two axes (*structure → intuition*, *institution → cosmos*), with links to everything that is live.
+- **§2 Ledger of artefacts.** Thirty works placed on two axes (*structure → intuition*, *institution → cosmos*), with links to everything that is live.
 - **§3 Working doctrine.** Five theses.
 - **§4 End of transmission.**
 

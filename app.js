@@ -143,7 +143,7 @@
       </button>
       <div class="body" id="${bodyId}"><div>
         <p>${a.text}</p>
-        ${a.url ? `<a class="open-link" href="${a.url}" target="_blank" rel="noopener">open ${a.url.replace('https://', '')} ↗</a>`
+        ${a.url ? `<a class="open-link" href="${a.url}" target="_blank" rel="noopener">${a.label || 'open ' + a.url.replace('https://', '')} ↗</a>`
                 : `<span class="no-link">${a.status === 'internal' ? '— in service, not public —' : a.status === 'workshop' ? '— still on the workbench —' : a.status === 'file' ? '— runs offline, as a single file —' : '— available on request —'}</span>`}
       </div></div>`;
     li.querySelector('.head').addEventListener('click', () => toggle(a.id));

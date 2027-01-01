@@ -60,7 +60,7 @@ window.ARTEFACTS = [
     medium: "RACI · ADKAR · Prosci",
     text: "Service design for a three-person change unit sitting next to the transformation office: a RACI with exactly one accountable per row, an arbitration path, capacity limits on simultaneous interventions, and a network of Change Champions with backups." },
   { id: "015", title: "Codex Scientiae", kind: "institution", year: null, status: "method",
-    url: null, x: .42, y: .32,
+    url: "https://github.com/GODusesVPN/working-notes/blob/main/notes/codex-scientiae.md", label: "read the note on GitHub", x: .42, y: .32,
     medium: "Knowledge-management framework · EN / FR",
     text: "Acquire, articulate, retain, share, apply, renew. Polanyi's tacit knowing comes before repository thinking. Written in three reading depths, for the colleague, the practitioner and the specialist cell, with handover interviews and knowledge-concentration grids." },
   { id: "016", title: "HR Games Training Room", kind: "institution", year: 2026, status: "live",
@@ -96,7 +96,7 @@ window.ARTEFACTS = [
     medium: "81-slide talk · Lëtzebuergesch",
     text: "An AI-literacy evening for people who never asked for one. A next-word game with the audience, a webcam classifier, a philosopher who never existed, dialect tests, then Clever Hans next to Othello-GPT." },
   { id: "023", title: "Relational Sovereignty", kind: "text", year: 2026, status: "method",
-    url: null, x: .5, y: .46,
+    url: "https://github.com/GODusesVPN/working-notes/blob/main/notes/relational-sovereignty.md", label: "read the note on GitHub", x: .5, y: .46,
     medium: "Framework · Eurasia & infrastructure",
     text: "Sovereignty as the practical ability to refuse. Railways, cables, clouds and payment rails are constitutions of dependence. A corridor moves power across a territory; a bridge gives the crossed their share of its terms. Applied to Luxembourg's AI in a Luxembourgish op-ed draft." },
 
@@ -108,7 +108,29 @@ window.ARTEFACTS = [
   { id: "025", title: "ITP", kind: "field", year: 2026, status: "field",
     url: null, x: .95, y: .66,
     medium: "ITP Transmission Protocol",
-    text: "A recursive band concept: throat and overtone singing over drones, build-up guitar, koto-trainer timbres from vintage Suiko machines, with an archaic-futurist visual language." }
+    text: "A recursive band concept: throat and overtone singing over drones, build-up guitar, koto-trainer timbres from vintage Suiko machines, with an archaic-futurist visual language." },
+
+  // ── Public on GitHub
+  { id: "026", title: "Toward a Philosophy of AI", kind: "text", year: 2026, status: "code",
+    url: "https://github.com/GODusesVPN/working-notes/tree/main/philosophy-of-ai", label: "read on GitHub", x: .88, y: .78,
+    medium: "Treatise in progress · 4 chapters",
+    text: "An evolving treatise that starts from events in AI and asks what they reveal. Machine proofs nobody has read, the demarcation problem of trivial machines, artificial historicity, and a machine that never waited. Working theses are revised when events contradict them, and the revisions stay in the log." },
+  { id: "027", title: "Working Notes", kind: "text", year: 2026, status: "code",
+    url: "https://github.com/GODusesVPN/working-notes", label: "read on GitHub", x: .64, y: .56,
+    medium: "Essays & framework notes",
+    text: "AI Is Humean, Not Human. Anthropic Noise. The Turing Turn. The Tribunal Without a Judge. Four essays beside shorter notes on sovereignty, knowledge and understanding under AI. Each note opens with its claim and ends with the questions it leaves open." },
+  { id: "028", title: "Open-Minded Bayes", kind: "machine", year: 2026, status: "code",
+    url: "https://github.com/GODusesVPN/open-minded-bayes", label: "open on GitHub", x: .22, y: .78,
+    medium: "Python package · epistemology",
+    text: "Bayesian updating for when the true hypothesis may not be on the list yet. Every hypothesis space keeps a reserve for what nobody has conceived, so absolute confidence comes back as an interval. The heuristics stay open to their own defeat." },
+  { id: "029", title: "Reflexive Bias Audit", kind: "machine", year: 2026, status: "code",
+    url: "https://github.com/GODusesVPN/reflexive-bias-audit", label: "open on GitHub", x: .16, y: .42,
+    medium: "Python toolkit · second-order bias",
+    text: "Measures how far an output sits from several baselines, then asks whether the choice of baseline is itself biased. When the verdict flips with the reference class, the tool says so and hands the decision back as a normative one." },
+  { id: "030", title: "Solve et Coagula", kind: "machine", year: 2026, status: "code",
+    url: "https://github.com/GODusesVPN/solve-et-coagula", label: "open on GitHub", x: .6, y: .7,
+    medium: "Essay & Python experiment",
+    text: "Can a machine loosen its assumptions without lowering its standards of evidence? PSYCHE relaxes priors, adds counter-hypotheses and checks them on separate data. The counts of where this hurts are published next to the counts of where it helps." }
 ];
 
 window.KINDS = {
@@ -121,6 +143,7 @@ window.KINDS = {
 
 window.STATUS = {
   live: "live",
+  code: "on github",
   workshop: "workshop",
   file: "offline file",
   internal: "in service",
