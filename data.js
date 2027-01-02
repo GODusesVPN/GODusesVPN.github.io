@@ -113,8 +113,8 @@ window.ARTEFACTS = [
   // ── Public on GitHub
   { id: "026", title: "Toward a Philosophy of AI", kind: "text", year: 2026, status: "code",
     url: "https://github.com/GODusesVPN/working-notes/tree/main/philosophy-of-ai", label: "read on GitHub", x: .88, y: .78,
-    medium: "Treatise in progress · 4 chapters",
-    text: "An evolving treatise that starts from events in AI and asks what they reveal. Machine proofs nobody has read, the demarcation problem of trivial machines, artificial historicity, and a machine that never waited. Working theses are revised when events contradict them, and the revisions stay in the log." },
+    medium: "Ongoing treatise · 5 chapters so far",
+    text: "An evolving treatise that starts from events in AI and asks what they reveal. Machine proofs nobody has read, the demarcation problem of trivial machines, artificial historicity, a machine that never waited, and who decides what a correction will mean for the next case. The work is ongoing: working theses are revised when events contradict them, and the revisions stay in the log." },
   { id: "027", title: "Working Notes", kind: "text", year: 2026, status: "code",
     url: "https://github.com/GODusesVPN/working-notes", label: "read on GitHub", x: .64, y: .56,
     medium: "Essays & framework notes",
